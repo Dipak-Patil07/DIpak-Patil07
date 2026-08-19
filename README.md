@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there 👋 I'm Dipak Patil
 
-<!--
-**Dipak-Patil07/DIpak-Patil07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔐 Aspiring SOC Analyst | Cybersecurity Enthusiast
+🎯 Currently pursuing **TryHackMe SAL1 (Security Analyst Level 1)**
 
-Here are some ideas to get you started:
+## 🎯 Currently Learning
+- SOC fundamentals, log analysis, network traffic analysis
+- SIEM basics, phishing analysis, incident response
+- MITRE ATT&CK framework
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools & Tech
+- Wireshark, Linux, Windows Event Logs, Nmap
+- Splunk / ELK (learning)
+
+## 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/dipak-patil02/
+- TryHackMe: https://tryhackme.com/p/dipakspatil0203
+- Email: dipakspatil789@gmail.com
+
+---
+⭐ Currently documenting my SAL1 learning journey — check my pinned repos!
